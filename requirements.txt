@@ -1,6 +1,6 @@
 streamlit
 tensorflow==2.22.1
 Pillow
-numpy
+numpy<2.6
 scikit-learn
 google-genai
